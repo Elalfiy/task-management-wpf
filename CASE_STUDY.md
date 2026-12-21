@@ -14,3 +14,7 @@ Desktop app where the manager manages the users and the employee updates the sta
 ## Tables
 
 Users, Tasks
+
+## Tested
+
+The XAML and C# compile with no errors. Run it from Visual Studio on Windows.
