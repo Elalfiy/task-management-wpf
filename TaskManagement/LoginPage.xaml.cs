@@ -30,35 +30,35 @@ namespace Assessment
             try
             {
 
+                if (emailtext.Text == "")
+                {
+                    MessageBox.Show("enter the email");
+                    return;
+                }
+
                 var user = db.Users.FirstOrDefault(x => x.Email == emailtext.Text);
-            
+
                 if (user == null)
                 {
-
-                    MessageBox.Show("email not found.");
+                    MessageBox.Show("email not found");
+                    return;
                 }
-               
 
-                if (user.Role_ == "Manager" && user.Password_ == password.Text)
-                {
-                    this.NavigationService.Navigate(new UserManagement());
-                }
                 if (user.Password_ != password.Text)
                 {
-                    MessageBox.Show("invaild pass ya 3m.");
+                    MessageBox.Show("wrong password");
+                    return;
                 }
 
-                else if (user.Role_ == "Employee")
+                // manager goes to the users page, employee to his tasks
+                if (user.Role_ == "Manager")
+                {
+                    NavigationService.Navigate(new UserManagement());
+                }
+                else
                 {
                     NavigationService.Navigate(new ViewTask(user.Name_));
                 }
-
-                if (emailtext.Text == "")
-                {
-                    MessageBox.Show("enter email ya handasa.");
-                }
-             
-             
             }
             catch (Exception ex)
             {

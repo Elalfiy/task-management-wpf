@@ -1,11 +1,14 @@
 CREATE TABLE Users
 (
+	UserID INT IDENTITY(1,1) PRIMARY KEY,
 	Name_ NVARCHAR(100),
 	Email NVARCHAR(100) UNIQUE ,
 	Password_ NVARCHAR(100),
 	Role_ NVARCHAR(100)
 );
 INSERT INTO Users(Name_,Email,Password_,Role_) VALUES
+('Youssef Elalfy', 'youssef@test.com', '123456', 'Manager'),
+('Test Employee', 'employee@test.com', '123456', 'Employee'),
 ('youssef', 'youssef@gmail.com', '12345678', 'Employee'),
 ('yara', 'yara@gmail.com', '87654321', 'Employee'),
 ('ibrahim', 'ibrahim@gmail.com', 'password1', 'Employee'),
