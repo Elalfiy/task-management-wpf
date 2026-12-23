@@ -9,15 +9,15 @@ CREATE TABLE Users
 INSERT INTO Users(Name_,Email,Password_,Role_) VALUES
 ('Youssef Elalfy', 'youssef@test.com', '123456', 'Manager'),
 ('Test Employee', 'employee@test.com', '123456', 'Employee'),
-('youssef', 'youssef@gmail.com', '12345678', 'Employee'),
-('yara', 'yara@gmail.com', '87654321', 'Employee'),
-('ibrahim', 'ibrahim@gmail.com', 'password1', 'Employee'),
-('hassan', 'hassan@gmail.com', 'password2', 'Manager'),
-('farah', 'farah@gmail.com', 'abcd1234', 'Employee'),
-('ahmed', 'ahmed@gmail.com', 'ahmed2023', 'Employee'),
-('mariam', 'mariam@gmail.com', 'pass1234', 'Manager'),
-('sara', 'sara@gmail.com', 'qwerty78', 'Employee'),
-('khaled', 'khaled@gmail.com', 'password3', 'Manager');
+('Test User 1', 'user1@test.com', '123456', 'Employee'),
+('Test User 2', 'user2@test.com', '123456', 'Employee'),
+('Test User 3', 'user3@test.com', '123456', 'Employee'),
+('Test User 4', 'user4@test.com', '123456', 'Manager'),
+('Test User 5', 'user5@test.com', '123456', 'Employee'),
+('Test User 6', 'user6@test.com', '123456', 'Employee'),
+('Test User 7', 'user7@test.com', '123456', 'Manager'),
+('Test User 8', 'user8@test.com', '123456', 'Employee'),
+('Test User 9', 'user9@test.com', '123456', 'Manager');
 
 CREATE TABLE Tasks
 (
