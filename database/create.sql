@@ -7,7 +7,7 @@ CREATE TABLE Users
 	Role_ NVARCHAR(100)
 );
 INSERT INTO Users(Name_,Email,Password_,Role_) VALUES
-('Youssef Elalfy', 'youssef@test.com', '123456', 'Manager'),
+('Youssef Elalfy', 'youssefelalfiy1@gmail.com', '123456', 'Manager'),
 ('Test Employee', 'employee@test.com', '123456', 'Employee'),
 ('Test User 1', 'user1@test.com', '123456', 'Employee'),
 ('Test User 2', 'user2@test.com', '123456', 'Employee'),
@@ -28,14 +28,3 @@ CREATE TABLE Tasks
 	TaskUserID INT,
 	FOREIGN KEY (TaskUserID) REFERENCES Users(UserID)
 );
-INSERT INTO Tasks (Title,Description_,Status_) VALUES
-('frontend', 'finsh loginpage', 'pending'),
-('backend', 'finish codebehind', 'in progress'),
-('database', 'not finsh database', 'completed'),
-('design', 'create homepage', 'pending'),
-('testing', 'fiansh test loginfunction', 'in progress'),
-('deployment', 'doesnt finsh app to server', 'completed'),
-('api', 'integrate user authent', 'pending'),
-('ui',' show components', 'in progress'),
-('secure', 'hash pass', 'completed'),
-('perform', 'check perfrom of app', 'pending');
