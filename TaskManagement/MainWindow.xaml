@@ -5,5 +5,5 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Assessment"
         mc:Ignorable="d"
-        Title="MainWindow" Height="550" Width="800" Source="LoginPage.xaml">
+        Title="Task Management" Height="550" Width="800" Source="LoginPage.xaml">
 </NavigationWindow>

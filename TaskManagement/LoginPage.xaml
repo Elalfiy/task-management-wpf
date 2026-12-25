@@ -8,7 +8,7 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="LoginPage">
 
-    <Grid Background="LightGray">
+    <Grid Background="#F4F6F8">
         <Grid.ColumnDefinitions>
             <ColumnDefinition/>
             <ColumnDefinition/>
@@ -20,15 +20,15 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
 
-        <Label Content="Login" Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="46" FontWeight="Bold"/>
+        <Label Content="Login" Grid.Column="0" Grid.ColumnSpan="2" Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="30" FontWeight="Bold"/>
 
         <Label Content="Email:" Grid.Column="0" Grid.Row="1" Style="{StaticResource labelstyle}"/>
         <Label Content="Password:" Grid.Column="0" Grid.Row="2" Style="{StaticResource labelstyle}"/>
 
-        <TextBox Name="emailtext" Grid.Column="1" Grid.Row="1" VerticalContentAlignment="Center" FontSize="25" Margin="30"/>
-        <TextBox Name="password" Grid.Column="1" Grid.Row="2" VerticalContentAlignment="Center" FontSize="25" Margin="30"/>
+        <TextBox Name="emailtext" Grid.Column="1" Grid.Row="1" VerticalContentAlignment="Center" FontSize="17" Margin="30"/>
+        <TextBox Name="password" Grid.Column="1" Grid.Row="2" VerticalContentAlignment="Center" FontSize="17" Margin="30"/>
 
-        <Button Content="Login" Grid.Column="1" Grid.Row="3" Background="Black" Foreground="White" FontSize="25" FontWeight="Bold" Margin="25,30,25,30" Width="350" Click="Login"/>
-        <Button Content="sigup" Grid.Row="3" Background="Black" Foreground="White" FontSize="25" FontWeight="Bold" Margin="25,30,25,30" Width="350" Click="signup"/>
+        <Button Content="Login" Grid.Column="1" Grid.Row="3" FontSize="17" FontWeight="Bold" Margin="25,30,25,30" Width="350" Click="Login"/>
+        <Button Content="sigup" Grid.Row="3" FontSize="17" FontWeight="Bold" Margin="25,30,25,30" Width="350" Click="signup"/>
     </Grid>
 </Page>
